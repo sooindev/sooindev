@@ -62,6 +62,115 @@ flowchart LR
 ## Coding Activity
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-578%20hrs-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-143%20hrs%2022%20mins-blue?style=flat)
+
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-277.93%20thousand%20lines%20of%20code-blue?style=flat)
+
+**🐱 My GitHub Data** 
+
+> 📦 228.2 kB Used in GitHub's Storage 
+ > 
+> 🏆 337 Contributions in the Year 2026
+ > 
+> 🚫 Not Opted to Hire
+ > 
+> 📜 14 Public Repositories 
+ > 
+> 🔑 25 Private Repositories 
+ > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                289 commits         ███████░░░░░░░░░░░░░░░░░░   28.50 % 
+🌆 Daytime                145 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
+🌃 Evening                439 commits         ███████████░░░░░░░░░░░░░░   43.29 % 
+🌙 Night                  141 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   150 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
+Tuesday                  121 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
+Wednesday                106 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
+Thursday                 307 commits         ████████░░░░░░░░░░░░░░░░░   30.28 % 
+Friday                   78 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+Saturday                 125 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
+Sunday                   127 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Seoul
+
+💬 Programming Languages: 
+Java                     4 hrs 4 mins        ███████████████░░░░░░░░░░   58.31 % 
+Markdown                 53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
+SQL                      49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
+YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
+Other                    18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
+
+🔥 Editors: 
+IntelliJ IDEA            3 hrs 48 mins       ██████████████░░░░░░░░░░░   54.55 % 
+Claude Code              3 hrs 10 mins       ███████████░░░░░░░░░░░░░░   45.45 % 
+
+🐱‍💻 Projects: 
+odolog_ios               4 hrs 50 mins       █████████████████░░░░░░░░   69.25 % 
+odolog                   1 hr 28 mins        █████░░░░░░░░░░░░░░░░░░░░   21.21 % 
+YETI-125                 29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
+backend                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+idea                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+
+💻 Operating System: 
+Mac                      6 hrs 59 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 4 hrs 22 mins (62.62%)
+
+✍️ 2,866 lines written by AI, 19 lines written by hand (99.34% AI-written)
+
+🔤 1,595,533 Input Tokens, 418,231 Output Tokens
+
+💵 $28.32 Estimated AI Cost This Week
+
+🧠 12 AI Sessions, 90 AI Prompts
+
+Opus                     2,956 lines         █████████████████████████   99.90 % 
+GPT                      3 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 99.34% of written lines came from AI
+📄 Detailed Prompter — average 565 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 0.64% of changed lines were hand-edited
+```
+
+**I Mostly Code in Java** 
+
+```text
+Java                     21 repos            █████████████░░░░░░░░░░░░   51.22 % 
+Dart                     7 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
+Swift                    3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+HTML                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+TypeScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+```
+
+
+
+**Timeline**
+
+![Lines of Code chart](https://raw.githubusercontent.com/sooindev/sooindev/main/assets/bar_graph.png)
+
+
+ Last Updated on 04/12/2026 12:53:12 UTC
 <!--END_SECTION:waka-->
 
 ---
