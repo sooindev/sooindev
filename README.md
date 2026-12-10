@@ -62,9 +62,9 @@ flowchart LR
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-585%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-588%20hrs%204%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-149%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-151%20hrs%2039%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
@@ -85,21 +85,21 @@ flowchart LR
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                290 commits         ███████░░░░░░░░░░░░░░░░░░   27.33 % 
-🌆 Daytime                163 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
-🌃 Evening                463 commits         ███████████░░░░░░░░░░░░░░   43.64 % 
-🌙 Night                  145 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
+🌞 Morning                290 commits         ███████░░░░░░░░░░░░░░░░░░   27.31 % 
+🌆 Daytime                163 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.35 % 
+🌃 Evening                464 commits         ███████████░░░░░░░░░░░░░░   43.69 % 
+🌙 Night                  145 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   157 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
-Tuesday                  125 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
-Wednesday                110 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
-Thursday                 307 commits         ███████░░░░░░░░░░░░░░░░░░   28.93 % 
+Monday                   157 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
+Tuesday                  125 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
+Wednesday                111 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
+Thursday                 307 commits         ███████░░░░░░░░░░░░░░░░░░   28.91 % 
 Friday                   83 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
-Saturday                 148 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
-Sunday                   131 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
+Saturday                 148 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
+Sunday                   131 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
 ```
 
 
@@ -109,46 +109,47 @@ Sunday                   131 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     6 hrs 13 mins       █████████████████░░░░░░░░   66.06 % 
-Markdown                 1 hr 58 mins        █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
-CSS                      44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
-Other                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
-JavaScript               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Java                     6 hrs 47 mins       ███████████████░░░░░░░░░░   58.95 % 
+Markdown                 2 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
+CSS                      1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
+JavaScript               20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.91 % 
+Other                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
 
 🔥 Editors: 
-IntelliJ IDEA            7 hrs 4 mins        ███████████████████░░░░░░   75.00 % 
-Claude Code              2 hrs 21 mins       ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+IntelliJ IDEA            7 hrs 25 mins       ████████████████░░░░░░░░░   64.46 % 
+Claude Code              4 hrs 5 mins        █████████░░░░░░░░░░░░░░░░   35.54 % 
 
 🐱‍💻 Projects: 
-odolog_ios               6 hrs 56 mins       ██████████████████░░░░░░░   73.61 % 
-YETI-125                 2 hrs 27 mins       ███████░░░░░░░░░░░░░░░░░░   26.11 % 
-user                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+odolog_ios               7 hrs 44 mins       █████████████████░░░░░░░░   67.14 % 
+YETI-125                 3 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   32.63 % 
+user                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
 
 💻 Operating System: 
-Mac                      9 hrs 25 mins       █████████████████████████   100.00 % 
+Mac                      11 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 37 mins (80.85%)
+⏱ AI Coding Time: 9 hrs 41 mins (84.07%)
 
-✍️ 5,831 lines written by AI, 7 lines written by hand (99.88% AI-written)
+✍️ 9,336 lines written by AI, 7 lines written by hand (99.93% AI-written)
 
-🔤 1,747,933 Input Tokens, 605,575 Output Tokens
+🔤 2,377,454 Input Tokens, 858,484 Output Tokens
 
-💵 $51.97 Estimated AI Cost This Week
+💵 $65.88 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 231 AI Prompts
+🧠 27 AI Sessions, 245 AI Prompts
 
-Opus                     4,529 lines         █████████████████░░░░░░░░   68.41 % 
-GPT                      2,091 lines         ████████░░░░░░░░░░░░░░░░░   31.59 % 
+Opus                     8,126 lines         ████████████████████░░░░░   79.53 % 
+GPT                      2,091 lines         █████░░░░░░░░░░░░░░░░░░░░   20.47 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.88% of written lines came from AI
-📝 Concise Prompter — average 408 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 0.11% of changed lines were hand-edited
+🤖 AI-Driven — 99.93% of written lines came from AI
+📝 Concise Prompter — average 407 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 0.07% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Java** 
@@ -168,7 +169,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/sooindev/sooindev/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 08:30:44 UTC
+ Last Updated on 10/12/2026 12:00:16 UTC
 <!--END_SECTION:waka-->
 
 ---
