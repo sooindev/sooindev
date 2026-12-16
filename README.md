@@ -62,9 +62,9 @@ flowchart LR
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-597%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-598%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-159%20hrs%2059%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-161%20hrs%2013%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
@@ -109,46 +109,45 @@ Sunday                   141 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     5 hrs 4 mins        ███████████░░░░░░░░░░░░░░   43.02 % 
-Markdown                 2 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
-Swift                    1 hr 45 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
-TypeScript               1 hr 16 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-CSS                      45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.43 % 
+Java                     5 hrs 29 mins       ███████████░░░░░░░░░░░░░░   42.10 % 
+Markdown                 2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
+Swift                    1 hr 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
+TypeScript               1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
+CSS                      45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 4 mins        █████████████████░░░░░░░░   68.33 % 
-IntelliJ IDEA            3 hrs 44 mins       ████████░░░░░░░░░░░░░░░░░   31.67 % 
+Claude Code              9 hrs 15 mins       ██████████████████░░░░░░░   70.92 % 
+IntelliJ IDEA            3 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   29.08 % 
 
 🐱‍💻 Projects: 
-odolog                   9 hrs 16 mins       ████████████████████░░░░░   78.56 % 
-YETI-125                 1 hr 17 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
-odolog_ios               1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
-PythonProject1           7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
+odolog                   10 hrs 47 mins      █████████████████████░░░░   82.71 % 
+YETI-125                 1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
+odolog_ios               50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
+PythonProject1           7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
 
 💻 Operating System: 
-Mac                      11 hrs 48 mins      █████████████████████████   100.00 % 
+Mac                      13 hrs 2 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 40 mins (90.46%)
+⏱ AI Coding Time: 11 hrs 37 mins (89.14%)
 
-✍️ 19,074 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 24,227 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 5,085,236 Input Tokens, 1,482,914 Output Tokens
+🔤 5,923,088 Input Tokens, 1,782,331 Output Tokens
 
-💵 $111.26 Estimated AI Cost This Week
+💵 $128.79 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 128 AI Prompts
+🧠 23 AI Sessions, 139 AI Prompts
 
-Opus                     19,699 lines        █████████████████████████   99.20 % 
-GPT                      158 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+Opus                     25,219 lines        █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 912 characters per prompt
+📄 Detailed Prompter — average 985 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -170,7 +169,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/sooindev/sooindev/main/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 17:34:28 UTC
+ Last Updated on 16/12/2026 10:33:34 UTC
 <!--END_SECTION:waka-->
 
 ---
