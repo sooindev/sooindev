@@ -62,19 +62,19 @@ flowchart LR
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-598%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-599%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-161%20hrs%2013%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-162%20hrs%2019%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-331.37%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-341.26%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 227.8 kB Used in GitHub's Storage 
+> 📦 229.3 kB Used in GitHub's Storage 
  > 
-> 🏆 385 Contributions in the Year 2026
+> 🏆 392 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -85,21 +85,21 @@ flowchart LR
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                296 commits         ███████░░░░░░░░░░░░░░░░░░   26.71 % 
-🌆 Daytime                177 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
-🌃 Evening                481 commits         ███████████░░░░░░░░░░░░░░   43.41 % 
-🌙 Night                  154 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
+🌞 Morning                296 commits         ███████░░░░░░░░░░░░░░░░░░   26.55 % 
+🌆 Daytime                177 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
+🌃 Evening                488 commits         ███████████░░░░░░░░░░░░░░   43.77 % 
+🌙 Night                  154 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   172 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
-Tuesday                  135 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
-Wednesday                111 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
-Thursday                 311 commits         ███████░░░░░░░░░░░░░░░░░░   28.07 % 
-Friday                   87 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
-Saturday                 151 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
-Sunday                   141 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
+Monday                   172 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.43 % 
+Tuesday                  135 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
+Wednesday                118 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
+Thursday                 311 commits         ███████░░░░░░░░░░░░░░░░░░   27.89 % 
+Friday                   87 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
+Saturday                 151 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.54 % 
+Sunday                   141 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.65 % 
 ```
 
 
@@ -109,45 +109,43 @@ Sunday                   141 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     5 hrs 29 mins       ███████████░░░░░░░░░░░░░░   42.10 % 
-Markdown                 2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
-Swift                    1 hr 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
-TypeScript               1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
-CSS                      45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
+Java                     5 hrs 14 mins       ███████████░░░░░░░░░░░░░░   43.38 % 
+Markdown                 2 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   18.96 % 
+Swift                    2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
+TypeScript               1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
+Other                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
 
 🔥 Editors: 
-Claude Code              9 hrs 15 mins       ██████████████████░░░░░░░   70.92 % 
-IntelliJ IDEA            3 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   29.08 % 
+Claude Code              8 hrs 35 mins       ██████████████████░░░░░░░   71.14 % 
+IntelliJ IDEA            3 hrs 29 mins       ███████░░░░░░░░░░░░░░░░░░   28.86 % 
 
 🐱‍💻 Projects: 
-odolog                   10 hrs 47 mins      █████████████████████░░░░   82.71 % 
-YETI-125                 1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
-odolog_ios               50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
-PythonProject1           7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+odolog                   11 hrs 55 mins      █████████████████████████   98.71 % 
+PythonProject1           7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+odolog_ios               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 💻 Operating System: 
-Mac                      13 hrs 2 mins       █████████████████████████   100.00 % 
+Mac                      12 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 37 mins (89.14%)
+⏱ AI Coding Time: 10 hrs 39 mins (88.22%)
 
-✍️ 24,227 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 24,570 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 5,923,088 Input Tokens, 1,782,331 Output Tokens
+🔤 6,415,849 Input Tokens, 1,826,919 Output Tokens
 
-💵 $128.79 Estimated AI Cost This Week
+💵 $139.42 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 139 AI Prompts
+🧠 21 AI Sessions, 135 AI Prompts
 
-Opus                     25,219 lines        █████████████████████████   100.00 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     25,500 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 985 characters per prompt
+📄 Detailed Prompter — average 1,215 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -169,7 +167,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/sooindev/sooindev/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 10:33:34 UTC
+ Last Updated on 17/12/2026 03:52:47 UTC
 <!--END_SECTION:waka-->
 
 ---
