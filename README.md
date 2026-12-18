@@ -62,9 +62,9 @@ flowchart LR
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-599%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-600%20hrs%2017%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-162%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-162%20hrs%2046%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
@@ -109,43 +109,42 @@ Sunday                   141 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     5 hrs 14 mins       ███████████░░░░░░░░░░░░░░   43.38 % 
-Markdown                 2 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   18.96 % 
-Swift                    2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
-TypeScript               1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
-Other                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+Java                     4 hrs 48 mins       ███████████░░░░░░░░░░░░░░   42.37 % 
+Markdown                 2 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   17.87 % 
+Swift                    2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   17.72 % 
+TypeScript               1 hr 45 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
+Other                    19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 35 mins       ██████████████████░░░░░░░   71.14 % 
-IntelliJ IDEA            3 hrs 29 mins       ███████░░░░░░░░░░░░░░░░░░   28.86 % 
+Claude Code              8 hrs 9 mins        ██████████████████░░░░░░░   71.90 % 
+IntelliJ IDEA            3 hrs 11 mins       ███████░░░░░░░░░░░░░░░░░░   28.10 % 
 
 🐱‍💻 Projects: 
-odolog                   11 hrs 55 mins      █████████████████████████   98.71 % 
-PythonProject1           7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
-odolog_ios               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+odolog                   11 hrs 14 mins      █████████████████████████   98.93 % 
+PythonProject1           7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 
 💻 Operating System: 
-Mac                      12 hrs 5 mins       █████████████████████████   100.00 % 
+Mac                      11 hrs 21 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 39 mins (88.22%)
+⏱ AI Coding Time: 9 hrs 57 mins (87.71%)
 
-✍️ 24,570 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 26,530 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 6,415,849 Input Tokens, 1,826,919 Output Tokens
+🔤 5,910,233 Input Tokens, 1,789,486 Output Tokens
 
-💵 $139.42 Estimated AI Cost This Week
+💵 $131.45 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 135 AI Prompts
+🧠 20 AI Sessions, 125 AI Prompts
 
-Opus                     25,500 lines        █████████████████████████   100.00 % 
+Opus                     27,441 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,215 characters per prompt
+📄 Detailed Prompter — average 1,089 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -167,7 +166,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/sooindev/sooindev/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 03:52:47 UTC
+ Last Updated on 18/12/2026 03:08:27 UTC
 <!--END_SECTION:waka-->
 
 ---
