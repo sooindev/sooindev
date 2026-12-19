@@ -109,43 +109,43 @@ Sunday                   141 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     4 hrs 48 mins       ███████████░░░░░░░░░░░░░░   42.37 % 
-Markdown                 2 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   17.87 % 
-Swift                    2 hrs               ████░░░░░░░░░░░░░░░░░░░░░   17.72 % 
-TypeScript               1 hr 45 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
-Other                    19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
+Java                     4 hrs 22 mins       ██████████░░░░░░░░░░░░░░░   41.28 % 
+Swift                    2 hrs               █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
+Markdown                 1 hr 58 mins        █████░░░░░░░░░░░░░░░░░░░░   18.73 % 
+TypeScript               1 hr 33 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
+Other                    19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 9 mins        ██████████████████░░░░░░░   71.90 % 
-IntelliJ IDEA            3 hrs 11 mins       ███████░░░░░░░░░░░░░░░░░░   28.10 % 
+Claude Code              7 hrs 36 mins       ██████████████████░░░░░░░   71.94 % 
+IntelliJ IDEA            2 hrs 58 mins       ███████░░░░░░░░░░░░░░░░░░   28.06 % 
 
 🐱‍💻 Projects: 
-odolog                   11 hrs 14 mins      █████████████████████████   98.93 % 
-PythonProject1           7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+odolog                   10 hrs 27 mins      █████████████████████████   98.85 % 
+PythonProject1           7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
 
 💻 Operating System: 
-Mac                      11 hrs 21 mins      █████████████████████████   100.00 % 
+Mac                      10 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 57 mins (87.71%)
+⏱ AI Coding Time: 9 hrs 11 mins (86.89%)
 
-✍️ 26,530 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 25,860 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 5,910,233 Input Tokens, 1,789,486 Output Tokens
+🔤 5,460,094 Input Tokens, 1,696,049 Output Tokens
 
-💵 $131.45 Estimated AI Cost This Week
+💵 $122.07 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 125 AI Prompts
+🧠 18 AI Sessions, 119 AI Prompts
 
-Opus                     27,441 lines        █████████████████████████   100.00 % 
+Opus                     26,765 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,089 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📄 Detailed Prompter — average 1,143 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -166,7 +166,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/sooindev/sooindev/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 03:08:27 UTC
+ Last Updated on 19/12/2026 03:02:16 UTC
 <!--END_SECTION:waka-->
 
 ---
